@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "brawler",
+	"version": "${version}",
+	"name": "Spirit Brawler",
+	"description": "An original brawler moveset: self-healing, dash strikes, ground slams, force waves, guard and a flurry barrage, all with particle VFX.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/brawler/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.brawler.BrawlerMod"],
+		"client": ["com.brawler.client.BrawlerClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
